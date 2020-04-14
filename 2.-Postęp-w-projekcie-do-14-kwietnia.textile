@@ -12,4 +12,5 @@ Na Slack'u prace polegały na komunikacji pomiędzy członkami w pozostałym cza
 Github służył nam głównie jako repozytorium na którym początkowo zostały zamieszczone tylko zasady i hasła i stopniowo będzie coraz więcej plików. Obecnie rozszerzyliśmy wykorzystywane zasoby o wiki, tablice Kanban, dodaliśmy kamienie milowe oraz zadania które już zrobiliśmy oraz które planujemy.
 Plan dalszej pracy jest ustalony za pomocą kamieni milowych.
 Ustaliliśmy, że gra będzie zawierała kategorie i hasła takie jak w pliku hasla.txt oraz dodatkową funkcjonalność jako uzależnienie wyniku od poziomu trudności i ilości pomyłek.
-
+Jako komunikatorów będziemy używać Discorda, Slacka oraz głównie GitHuba ponieważ wydaje się nam najbardziej funkcjonalny oraz możemy zamieszczać w nim na bieżąco kod.
+Jako oprogramowanie wybraliśmy PyCharma, PyQt5, peewee
