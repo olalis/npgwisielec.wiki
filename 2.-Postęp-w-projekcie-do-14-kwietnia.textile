@@ -11,4 +11,5 @@ Odbyliśmy również debatę na temat "Co ważniejsze, funkcjonalność programu
 Na Slack'u prace polegały na komunikacji pomiędzy członkami w pozostałym czasie (poza spotkaniami głosowymi), poruszaliśmy tam tematy, których nie doprecyzowaliśmy na Discordzie, jak również zamieszczaliśmy plan na najbliższy czas tj. tydzień.
 Github służył nam głównie jako repozytorium na którym początkowo zostały zamieszczone tylko zasady i hasła i stopniowo będzie coraz więcej plików. Obecnie rozszerzyliśmy wykorzystywane zasoby o wiki, tablice Kanban, dodaliśmy kamienie milowe oraz zadania które już zrobiliśmy oraz które planujemy.
 Plan dalszej pracy jest ustalony za pomocą kamieni milowych.
+Ustaliliśmy, że gra będzie zawierała kategorie i hasła takie jak w pliku hasla.txt oraz dodatkową funkcjonalność jako uzależnienie wyniku od poziomu trudności i ilości pomyłek.
 
