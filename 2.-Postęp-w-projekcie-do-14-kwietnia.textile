@@ -13,7 +13,8 @@ Github służył nam głównie jako repozytorium na którym początkowo zostały
 Plan dalszej pracy jest ustalony za pomocą kamieni milowych.
 Ustaliliśmy, że gra będzie zawierała kategorie i hasła takie jak w pliku hasla.txt oraz dodatkową funkcjonalność jako uzależnienie wyniku od poziomu trudności i ilości pomyłek.
 Jako komunikatorów będziemy używać Discorda, Slacka oraz głównie GitHuba ponieważ wydaje się nam najbardziej funkcjonalny oraz możemy zamieszczać w nim na bieżąco kod.
-Podczas etapu "Konfiguracja środowiska programistycznego" musieliśmy pobrać potrzebne programy oraz rozszerzenia, aby móc zrealizować projekt oraz zapoznać się z nimi, ich podstawowymi funkcjami, interfejsem itp. 
+Następnie na Discordzie razem podjeliśmy decyzję jakie programy będą konieczne do realizacji projektu. Wybraliśmy jedno IDE, rozszerzenie do pracy z aplikacjami okienkowymi oraz program do tworzenia i umożliwiający korzystanie z baz danych. 
+Podczas etapu "Konfiguracja środowiska programistycznego" musieliśmy pobrać potrzebne,ustalone wcześniej programy oraz rozszerzenia, aby móc zrealizować projekt oraz zapoznać się z nimi, ich podstawowymi funkcjami, interfejsem itp. 
 Programy wykorzystywane przez nas do realizacji projektu:
 -PyCharm,
 -PyQt5,
