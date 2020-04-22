@@ -15,7 +15,7 @@ Ustaliliśmy, że gra będzie zawierała kategorie i hasła takie jak w pliku ha
 Jako komunikatorów będziemy używać Discorda, Slacka oraz głównie GitHuba ponieważ wydaje się nam najbardziej funkcjonalny oraz możemy zamieszczać w nim na bieżąco kod.
 Podczas etapu "Konfiguracja środowiska programistycznego" musieliśmy pobrać potrzebne programy oraz rozszerzenia, aby móc zrealizować projekt oraz zapoznać się z nimi, ich podstawowymi funkcjami, interfejsem itp. 
 Programy wykorzystywane przez nas do realizacji projektu:
--PyCharma,
+-PyCharm,
 -PyQt5,
 -peewee,
 -DB Browser for SQLite
