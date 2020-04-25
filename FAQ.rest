@@ -1,7 +1,7 @@
 **Problem z wyświetlaniem okna**
 
 1) Jeśli napisy są obcięte należy:
-          - Sprawdzić ustawienia ekranu (domyślny rozmiar 125%)
+          - Sprawdzić ustawienia skalowania ekranu w Windowsie (domyślny rozmiar 125%)
 
 
 
