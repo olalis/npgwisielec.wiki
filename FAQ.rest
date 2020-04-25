@@ -2,3 +2,10 @@
 
 1) Jeśli napisy są obcięte należy:
           - Sprawdzić ustawienia ekranu (domyślny rozmiar 125%)
+
+
+**Problem z bazą danych**
+
+1) Jeśli dane nie zostały dodane poprawnie:
+          - Usunąć z katalogu projektu plik "wisielec.db"
+          - Ponownie uruchomić grę
