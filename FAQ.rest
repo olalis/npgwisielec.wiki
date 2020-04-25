@@ -4,6 +4,7 @@
           - Sprawdzić ustawienia ekranu (domyślny rozmiar 125%)
 
 
+
 **Problem z bazą danych**
 
 1) Jeśli dane nie zostały dodane poprawnie:
