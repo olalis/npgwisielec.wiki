@@ -1,12 +1,12 @@
 Od 14.04.2020 do 17.04.2020 trwały prace nad zaprojektowaniem bazy danych oraz stworzeniu funkcji odpowiedzialnych za jej obsługę. W pliku "baza.py" zaimplementowano model a następnie cztery funkcje. Po uruchomieniu programu tworzona jest baza danych znajdująca się w pliku "wisielec.db" do której dodano dane z plików csv. Za prace na tym etapie odpowiedzialna była Aleksandra Lis.
 Model bazy danych składa się z trzech tabel powiązanych ze sobą:
-1.  Poziom:
-    * id
-    * poziom (kolejne pola zawierają nazwy poziomów trudności)
-2. Kategoria:
+* Poziom:
+    * * id
+    * * poziom (kolejne pola zawierają nazwy poziomów trudności)
+* Kategoria:
     * id
     * kategoria (kolejne pola zawierają nazwy kategorii)
-3. Hasło:
+* Hasło:
     * id
     * poziom (jest to klucz obcy do pola id w tabeli Poziom)
     * kategoria (jest to klucz obcy do pola id w tabeli Kategoria)
