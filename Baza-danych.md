@@ -11,6 +11,7 @@ Model bazy danych składa się z trzech tabel powiązanych ze sobą:
     * poziom (jest to klucz obcy do pola id w tabeli Poziom)
     * kategoria (jest to klucz obcy do pola id w tabeli Kategoria)
     * hasło (kolejne pola zawierają hasła które są przypisane do konkretnego poziomu oraz kategorii)
+
 Kolejno zostały utworzone funkcje odpowiedzialne za odczyt danych z plików csv oraz :
 * czy_jest - używana w funkcji czytaj_dane, sprawdza czy w katalogu projektu znajdują się pliki o podanej nazwie z rozszerzeniem csv 
 * czytaj_dane - używana w funkcji dodaj_dane, odczytuje z pliku csv (o ile funkcja czy_jest zwróci wartość True) dane i zwraca je w formie listy list aby umożliwić ich dodanie do bazy danych
