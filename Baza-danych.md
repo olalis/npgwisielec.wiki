@@ -17,4 +17,5 @@ Kolejno zostały utworzone funkcje odpowiedzialne za odczyt danych z plików csv
 * czytaj_dane - używana w funkcji dodaj_dane, odczytuje z pliku csv (o ile funkcja czy_jest zwróci wartość True) dane i zwraca je w formie listy list aby umożliwić ich dodanie do bazy danych
 * dodaj_dane - używana w funkcji polacz, dodaje dane otrzymane od czytaj_dane do bazy danych
 * polacz - główna funkcja odpowiedzialna za stworzenie bazy danych i dodaniu danych do niej za pomocą powyższych funkcji. W kodzie zawarte są dwie wersje tej funkcji: testowa (ułatwiająca prace w trakcie tworzenia aplikacji, każdorazowo podczas uruchamiania programu tworzona jest nowa baza danych) oraz końcową (wykorzystywana w gotowej aplikacji, tworzy bazę danych tylko gdy nie istnieje)
+
 Po dodaniu utworzonego kodu na GitHuba każdy z członków sprawdził czy baza danych jest poprawnie tworzona. Użyto do tego programu DB Browser for SQLite. Nie wykryto żadnych błędów.
