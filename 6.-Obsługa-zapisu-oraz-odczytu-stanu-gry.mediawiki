@@ -1,0 +1,3 @@
+Okres trwania prac na tym etapie przypada na koniec kwietnia oraz pierwsze trzy dniu w maju. Jest to część projektu, której ukończenie było konieczne, aby spełnić jedną z funkcjonalności gry, a mianowicie:
+-Zapis oraz odczyt stanu gry
+Za koordynację prac oraz efekt końcowy tego etapu odpowiedzialny był Łukasz Rams
