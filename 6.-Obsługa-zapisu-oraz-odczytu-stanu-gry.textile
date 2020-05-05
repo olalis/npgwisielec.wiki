@@ -6,6 +6,7 @@ Pierwsza wersja realizacji danej funkcjonalności została dodana 28 kwietnia, a
 Gra korzystała z zapisu do rejestrów, lecz pojawiła się sugestia, iż lepiej byłoby aby zapis wykorzystywał istniejącą bazę danych, toteż Łukasz Rams razem z Aleksandrą Lis podjął pracę nad taką zmianą. Zadaniem Aleksandry była modyfikacja bazy danych, natomiast zadaniem Łukasza modyfikacja programu. 
 Prace przebiegły sprawnie i już 3 maja pojawiła się wersja, wykorzystująca bazę danych, jako miejsce do przechowywania informacji, o stanie zapisanej gry.
 
+
 Początkowym założeniem naszego zespołu, było wykonanie aplikacji GUI, nie pomniejszając przy tym jej funkcjonalności, toteż dodatkowo, aplikacja została wyposażona w:
 *Skróty klawiszowe
 *Okno pytające o zapis gry
