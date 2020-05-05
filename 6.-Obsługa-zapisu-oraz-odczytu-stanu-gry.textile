@@ -1,0 +1,13 @@
+Okres trwania prac na tym etapie przypada na koniec kwietnia oraz pierwsze trzy dniu w maju. Jest to część projektu, której ukończenie było konieczne, aby spełnić jedną z funkcjonalności gry, a mianowicie:
+* Zapis oraz odczyt stanu gry.
+
+Za koordynację prac oraz efekt końcowy tego etapu odpowiedzialny był Łukasz Rams.
+Pierwsza wersja realizacji danej funkcjonalności została dodana 28 kwietnia, a już kolejnego dnia została zaktualizowana, pod kątem występującego błędu, który to sprawiał, iż po wczytaniu gry, podawane litery nie zostawały odczytane i pojawiała się informacja, aby rozpocząć grę. Takie działanie powodowała jedna linijka kodu, która zabezpieczała grę przed nieokreślonym działaniem, wyglądała ona następująco:<pre><if (self.wynik != None and not self.czy_wygrana() and self.liczba_prob !=0 ) :></pre> Aby gra działała poprawnie nadpisano tę część tak aby możliwe było korzystanie z aplikacji po wczytaniu <pre><if (self.wynik != None and not self.czy_wygrana() and self.liczba_prob !=0) or self.furtka_omijajaca_warunki_rozpoczecia == 1 :></pre> Niestety nie był to koniec, ponieważ gra po wczytaniu nie działała poprawnie, konieczne okazały się poprawki w funkcji wczytującej grę. Wykonana aktualizacja przyniosła pożądany efekt, stan gry był poprawnie zapisywany oraz wczytywany. 
+Gra korzystała z zapisu do rejestrów, lecz pojawiła się sugestia, iż lepiej byłoby aby zapis wykorzystywał istniejącą bazę danych, toteż Łukasz Rams razem z Aleksandrą Lis podjął pracę nad taką zmianą. Zadaniem Aleksandry była modyfikacja bazy danych, natomiast zadaniem Łukasza modyfikacja programu. 
+Prace przebiegły sprawnie i już 3 maja pojawiła się wersja, wykorzystująca bazę danych, jako miejsce do przechowywania informacji, o stanie zapisanej gry.
+Początkowym założeniem naszego zespołu, było wykonanie aplikacji GUI, nie pomniejszając przy tym jej funkcjonalności, toteż dodatkowo, aplikacja została wyposażona w:
+*Skróty klawiszowe
+*Okno pytające o zapis gry
+*Stosowne komunikaty
+Ostatnim etapem było uwzględnienie propozycji innych członków dotyczących poprawek     
+
