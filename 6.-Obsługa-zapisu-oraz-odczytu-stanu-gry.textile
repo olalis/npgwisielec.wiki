@@ -1,27 +1,28 @@
 Okres trwania prac na tym etapie przypada na koniec kwietnia oraz pierwsze trzy dniu w maju. Jest to część projektu, której ukończenie było konieczne, aby spełnić jedną z funkcjonalności gry, a mianowicie:
-* Zapis oraz odczyt stanu gry.
+      * Zapis oraz odczyt stanu gry.
 
 Za koordynację prac oraz efekt końcowy tego etapu odpowiedzialny był Łukasz Rams.
 Pierwsza wersja realizacji danej funkcjonalności została dodana 28 kwietnia, a już kolejnego dnia została zaktualizowana, pod kątem występującego błędu, który to sprawiał, iż po wczytaniu gry, podawane litery nie zostawały odczytane i pojawiała się informacja, aby rozpocząć grę. Takie działanie powodowała jedna linijka kodu, która zabezpieczała grę przed nieokreślonym działaniem, wyglądała ona następująco:<pre><if (self.wynik != None and not self.czy_wygrana() and self.liczba_prob !=0 ) :></pre> Aby gra działała poprawnie nadpisano tę część tak aby możliwe było korzystanie z aplikacji po wczytaniu <pre><if (self.wynik != None and not self.czy_wygrana() and self.liczba_prob !=0) or self.furtka_omijajaca_warunki_rozpoczecia == 1 :></pre> Niestety nie był to koniec, ponieważ gra po wczytaniu nie działała poprawnie, konieczne okazały się poprawki w funkcji wczytującej grę. Wykonana aktualizacja przyniosła pożądany efekt, stan gry był poprawnie zapisywany oraz wczytywany. 
 Gra korzystała z zapisu do rejestrów, lecz pojawiła się sugestia, iż lepiej byłoby aby zapis wykorzystywał istniejącą bazę danych, toteż Łukasz Rams razem z Aleksandrą Lis podjął pracę nad taką zmianą. Zadaniem Aleksandry była modyfikacja bazy danych, natomiast zadaniem Łukasza modyfikacja programu. 
 Prace przebiegły sprawnie i już 3 maja pojawiła się wersja, wykorzystująca bazę danych, jako miejsce do przechowywania informacji, o stanie zapisanej gry.
 
-
 Początkowym założeniem naszego zespołu, było wykonanie aplikacji GUI, nie pomniejszając przy tym jej funkcjonalności, toteż dodatkowo, aplikacja została wyposażona w:
-*Skróty klawiszowe
-*Okno pytające o zapis gry
-*Stosowne komunikaty
+* Skróty klawiszowe
+* Okno pytające o zapis gry
+* Stosowne komunikaty
+
 Ostatnim etapem było uwzględnienie propozycji innych członków dotyczących poprawek.
 
 Podsumowując prace związane z tym etapem, otrzymaliśmy grę w której:
-*Nie da się zapisać nierozpoczętej gry (zostaje wyświetlony komunikat)
-*Nie da się zapisać gry w momencie gdy zostanie wyświetlony komunikat o przegranej/wygranej
+* Nie da się zapisać nierozpoczętej gry (zostaje wyświetlony komunikat)
+* Nie da się zapisać gry w momencie gdy zostanie wyświetlony komunikat o przegranej/wygranej
 (zostaje wyświetlony ten sam komunikat co w pierwszym przypadku)
-*Zapisaną grę można nadpisać w dowolnym momencie (z wyłączeniem powyższych przypadków)
-*Grę można wczytać w dowolnym momencie(włącznie z przypadkiem pierwszym i drugim)
-*Jeśli nie rozpoczęto gry, ani nie wczytano podanie litery kończy się stosownym komunikatem (zachowanie poprzedniej funkcjonalności)
-*Jeśli wczytamy lub rozpoczniemy grę i następnie wciśniemy zakończ pojawi się okno dialogowe z pytaniem czy chcemy zapisać grę i jeśli wybierzemy:
-# Tak-zapisuje stan gry oraz zamyka grę
-# Nie-zamyka grę (nie usuwa wcześniej zapisanej gry)
+* Zapisaną grę można nadpisać w dowolnym momencie (z wyłączeniem powyższych przypadków)
+* Grę można wczytać w dowolnym momencie(włącznie z przypadkiem pierwszym i drugim)
+* Jeśli nie rozpoczęto gry, ani nie wczytano podanie litery kończy się stosownym komunikatem (zachowanie poprzedniej funkcjonalności)
+* Jeśli wczytamy lub rozpoczniemy grę i następnie wciśniemy zakończ pojawi się okno dialogowe z pytaniem czy chcemy zapisać grę i jeśli wybierzemy:
+** Tak - zapisuje stan gry oraz zamyka grę
+** Nie - zamyka grę (nie usuwa wcześniej zapisanej gry)
+* Jeśli nie wczytamy ani nie rozpoczniemy gry, a naciśniemy zakończ, okno nie pojawi się a gra się nie zapisze i zamknie
 
-*Jeśli nie wczytamy ani nie rozpoczniemy gry, a naciśniemy zakończ, okno nie pojawi się a gra się nie zapisze i zamknie
+Obecny wygląd, sposób działania oraz funkcjonalności spełniły wymagania członków zespołu, toteż prace na tym etapie zostały zakończone. Będą one kontynuowane, gdy w dalszej części projektu wystąpią takie potrzeby.
