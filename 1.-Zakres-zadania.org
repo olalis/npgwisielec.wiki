@@ -7,4 +7,4 @@ Funkcjonalności:
     4. Statystyka wygranych.
     5. Zapis/odczyt stanu gry.
     6. Jedna zaproponowane przez grupę. (Wynik końcowy uzależniony od ilości prób wpisania liter i wybranego 
-    poziomu trudności)
+       poziomu trudności)
