@@ -1,4 +1,3 @@
-
 Temat 14: Gra w wisielca
 Funkcjonalności:
 1. Baza haseł z poziomami łatwy, średni, trudny co najmniej 25 w każdym.
