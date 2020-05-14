@@ -11,7 +11,10 @@ Początkowym założeniem naszego zespołu, było wykonanie aplikacji GUI, nie p
 * Okno pytające o zapis gry
 * Stosowne komunikaty
 
-Ostatnim etapem było uwzględnienie propozycji innych członków dotyczących poprawek.
+Ostatnim etapem było uwzględnienie propozycji innych członków dotyczących poprawek, a mianowicie:
+* Usuniecie zbędnego kodu, który był wykorzystywany podczas kontroli przy programowaniu
+* Dodanie ikony do okna dialogowego
+* Zmiana roboczej wersji nazwy okna
 
 Podsumowując prace związane z tym etapem, otrzymaliśmy grę w której:
 * Nie da się zapisać nierozpoczętej gry (zostaje wyświetlony komunikat)
