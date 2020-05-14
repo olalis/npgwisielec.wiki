@@ -1,5 +1,9 @@
 Prace nad projektem rozpoczęły się około 23 marca, od nawiązania kontaktu pomiędzy członkami zespołu, utworzenia kont na portalach GitHub, Slack, Discord.
-Prace na Discordzie zostały zaplanowane na cotygodniowe spotkanie głosowe, na których omawialiśmy między innymi:
+Prace na Discordzie zostały zaplanowane na cotygodniowe spotkanie głosowe w piątki wieczorem.
+Ponadto zdecydowaliśmy się na korzystanie ze Slack'a w celu czatowania ze sobą.
+Początkowo każdy z nas musiał zapoznać się z grą Wisielec. Było to ułatwione gdyż każdy z nas spotkał się z tą grą już w dzieciństwie i tak naprawdę każdemu narzucał się w głowie pomysł jak ją zrealizować.
+Następnie musieliśmy ustalić wszystkie funkcjonalności gry. 
+Na pierwszych spotkaniach głosowych omawialiśmy między innymi:
 -Kto ma jakie doświadczenie i w czym jest dobry.
 -Jak rozumiemy zagadnienia projektu?
 -Jakie widzimy ich rozwiązanie?
@@ -9,14 +13,9 @@ Prace na Discordzie zostały zaplanowane na cotygodniowe spotkanie głosowe, na 
 -Jaka funkcjonalność będzie użyteczna?
 Odbyliśmy również debatę na temat "Co ważniejsze, funkcjonalność programu czy ładny wygląd?", czyli co jest lepsze, aplikacja działająca z konsoli, ale bardzo rozbudowana czy aplikacja z interfejsem graficznym o może uboższej funkcjonalności. Stwierdziliśmy, że w dzisiejszych czasach tak naprawdę bardzo liczy się wygląd i wybraliśmy aplikację z interfejsem graficznym, ale z założeniem, że nie musi być ona w cale mniej funkcjonalna. Wybór padł na aplikacje okienkową z polami tekstowymi do wypisywania komunikatów i polem do którego podajemy pojedyncze litery.
 Na Slack'u prace polegały na komunikacji pomiędzy członkami w pozostałym czasie (poza spotkaniami głosowymi), poruszaliśmy tam tematy, których nie doprecyzowaliśmy na Discordzie, jak również zamieszczaliśmy plan na najbliższy czas tj. tydzień.
-Github służył nam głównie jako repozytorium na którym początkowo zostały zamieszczone tylko zasady i hasła i stopniowo będzie coraz więcej plików. Po ćwiczeniu z przedmiotu,które miało na celu zapoznanie nas z systemami zarządzania projektem zdecydowaliśmy korzystać właśnie z GitHuba. Obecnie rozszerzyliśmy wykorzystywane zasoby o wiki, tablice Kanban, dodaliśmy kamienie milowe oraz zadania które już zrobiliśmy oraz które planujemy.
-Plan dalszej pracy jest ustalony za pomocą kamieni milowych.
+Ważnym etapem było również wybranie miejsca gdzie będziemy umieszczać wszystkie pliki związane z projektem oraz system do zarządzania pracy zespołu.
+Wybór padł na popularnego Githuba, na którym utworzyliśmy kamienie milowe, zadania do których przypisaliśmy członków zespołu oraz wiki. Środowisko to umożliwia również korzystanie z tablic Kanban i wygodne przenoszenie zadań między kolumnami : "Do zrobienia", "W trakcie", "Ukończone". Dodatkowo w celu zaplanowania prac stworzyliśmy wykres Gantt'a, który bardzo wygodnie ilustruje terminy zadań, które postawiliśmy przed sobą. 
+Na Githubie początkowo zostały zamieszczone zasady gry i hasła. 
 Ustaliliśmy, że gra będzie zawierała kategorie i hasła takie jak w pliku hasla.txt oraz dodatkową funkcjonalność jako uzależnienie wyniku od poziomu trudności i ilości pomyłek.
-Jako komunikatorów będziemy używać Discorda, Slacka oraz głównie GitHuba ponieważ wydaje się nam najbardziej funkcjonalny oraz możemy zamieszczać w nim na bieżąco kod.
-Następnie na Discordzie razem podjeliśmy decyzję jakie programy będą konieczne do realizacji projektu. Wybraliśmy jedno IDE, rozszerzenie do pracy z aplikacjami okienkowymi oraz program do tworzenia i umożliwiający korzystanie z baz danych. 
-Podczas etapu "Konfiguracja środowiska programistycznego" musieliśmy pobrać potrzebne,ustalone wcześniej programy oraz rozszerzenia, aby móc zrealizować projekt oraz zapoznać się z nimi, ich podstawowymi funkcjami, interfejsem itp. 
-Programy wykorzystywane przez nas do realizacji projektu:
--PyCharm,
--PyQt5,
--peewee,
--DB Browser for SQLite
+
+
