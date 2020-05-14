@@ -1,6 +1,4 @@
-Projekt z przedmiotu Narzędzia Pracy Grupowej
-***
-
+*Projekt z przedmiotu Narzędzia Pracy Grupowej*
 Temat 14
 Członkowie:
 * Ola Lis
