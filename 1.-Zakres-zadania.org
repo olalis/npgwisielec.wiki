@@ -6,4 +6,5 @@ Funkcjonalności:
     3. Implementacja zasad gry.
     4. Statystyka wygranych.
     5. Zapis/odczyt stanu gry.
-    6. Jedna zaproponowane przez grupę.
+    6. Jedna zaproponowane przez grupę. (Wynik końcowy uzależniony od ilości prób wpisania liter i wybranego 
+    poziomu trudności)
