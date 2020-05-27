@@ -1,7 +1,8 @@
-*Projekt z przedmiotu Narzędzia Pracy Grupowej 2020*
+**Projekt z przedmiotu Narzędzia Pracy Grupowej 2020**
+
 _Temat 14_
 
-Członkowie:
+**Członkowie:**
 * Aleksandra Lis
 * Łukasz Rams
 * Daniel Węgrzynowski
