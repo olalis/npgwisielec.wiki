@@ -1,0 +1,55 @@
+Po zaimplementowaniu wszystkich zaplanowanych funkcjonalności w projekcie przystąpiliśmy do etapu testowania naszej gry. Prace trwały od 25 do 27 maja. Każdy z członków z zespołu musiał przetestować wszystkie funkcjonalności:
+
+Baza haseł z poziomami łatwy, średni, trudny co najmniej 25 w każdym,
+* Obsługa kategorii haseł,
+* Implementacja zasad gry,
+* Statystyka wygranych,
+* Zapis/odczyt stanu gry,
+* Wynik końcowy uzależniony od ilości prób wpisania liter i wybranego poziomu trudności.
+
+Testowanie poszczególnych funkcjonalności zostało przeprowadzone w następujący sposób:
+
+**Baza haseł oraz obsługa kategorii haseł:**
+
+* sprawdzenie czy nazwy kategorii oraz poziomów trudności nie zawierają błędów ortograficznych,
+* kilkukrotne (5 razy) sprawdzanie wszystkich możliwych ustawień wyboru parametrów kategorii i poziomu trudności ( 5 kategorii oraz 3 poziomy trudności, łącznie 15 kombinacji) poprzez obserwację komunikatu mówiącego jakiego wyboru dokonano oraz próbę odgadnięcia hasła, aby sprawdzić czy w dobrej kategorii i na dobrym poziomie trudności się znajduje,
+* sprawdzenie pliku hasla.csv w celu weryfikacji pozostałych haseł (hasła, które nie zostały wylosowane).
+
+**Implementacja zasad gry**
+
+* sprawdzenie czy pasek nawigacyjny poprawnie obsługuje zasady gry tj. po kliknięciu na pole “Zasady gry” powinno się pokazać drugie pole “Wyświetl zasady gry”, kliknięcie w to pole powinno wyświetlić okno z zasadami,
+* sprawdzenie czy wyświetlone okno nawiązuje swoim stylem do głównego okna aplikacji,
+* sprawdzenie pojawiającego się tekstu pod kątem poprawności składniowej i ortograficznej,
+* sprawdzenie czy wyświetlenie/zamknięcie okna z zasadami nie powoduje niezdefiniowanego zachowania aplikacji,
+* sprawdzenie czy przedstawione zasady w jasny sposób opisują grę.
+
+**Statystyka wygranych**
+
+* sprawdzenie, czy wyświetlane dane są poprawne, poprzez wielokrotną zmianę danych, zarówno na wskutek gry, jak i przez zmiany w bazie danych,
+* sprawdzenie w powyższy sposób działania zarówno zapisu jak i odczytu danych,
+* sprawdzenie działania przycisku, który powoduje wyświetlenie wykresu,
+* sprawdzenie poprawności implementacji wykresu,
+* sprawdzenie, czy wszystkie elementy interfejsu są prawidłowo i w pełni wyświetlane,
+* sprawdzenie, czy wszystkie elementy interfejsu są jasno oraz poprawnie w ujęciu leksykalnym opisane.
+
+**Zapis/odczyt stanu gry**
+
+* sprawdzenie, czy aplikacja prawidłowo nie umożliwia zapisu nierozpoczętej gry oraz czy wyświetla się odpowiedni komunikat,
+* sprawdzenie, czy aplikacja prawidłowo nie umożliwia zapisu zakończonej gry oraz czy wyświetla się odpowiedni komunikat,
+* sprawdzenie, czy aplikacja prawidłowo zapisuje stan gry w każdym jej momencie, oprócz dwóch powyższych przypadków,
+* sprawdzenie, czy aplikacja prawidłowo odczytuje stan gry w każdym jej momencie, oprócz dwóch powyższych przypadków,
+* sprawdzenie, czy sekcje na pasku zadań prawidłowo uruchamiają proces zapisu i odczytu stanu gry,
+* sprawdzenie, czy skróty klawiszowe (które są przypisane do odpowiednich sekcji na pasku zadań) prawidłowo uruchamiają proces zapisu i odczytu stanu gry,
+* sprawdzenie, czy przycisk zakończ prawidłowo uruchamia okno służące do potwierdzenia chęci zapisu gry,
+* sprawdzenie, czy powyższe okno poprawnie uruchamia proces zapisu gry lub w wypadku negacji takiej chęci poprawnie zamyka grę,
+* sprawdzenie, czy powyższe okno nie wyświetla się kiedy gra nie jest w trakcie,
+* ogólna weryfikacja poprawności ortograficznej oraz składniowej opisu elementów interfejsu.
+
+**Wynik końcowy uzależniony od ilości prób wpisania liter i wybranego poziomu trudności**
+
+* sprawdzenie, czy wynik jest poprawnie liczony w zależności od liczby odgadniętych liter,
+* sprawdzenie, czy wynik jest poprawnie liczony zależności od poziomu trudności hasła,
+* sprawdzenie czy po popełnieniu pomyłki wynik się zmniejsza.
+
+
+Podczas całości tego etapu równocześnie z powyższymi testami, sprawdzaliśmy ogólną poprawność działania logiki całego programu, jego stabilność, poprawność pod względem leksykalnym jak i składniowym, poprawność wyświetlania wszystkich elementów interfejsu, spójność czcionki opisu i stylu graficznego całej gry oraz dokonywaliśmy drobnych poprawek w szacie graficznej tak, aby była ona wizualnie jak najbardziej przyjemna dla oka. 
